@@ -1,0 +1,369 @@
+2025-10-06 15:50:17,098 - root - INFO - ************  Test_001_Login  ***************
+2025-10-06 15:50:17,098 - root - INFO - ************  Verifying Homepage Title  ***************
+2025-10-06 15:50:18,427 - root - ERROR - ************  Homepage title test is failed  ***************
+2025-10-06 15:50:23,740 - root - INFO - ************  VERIFYING LOGIN TEST  ***************
+2025-10-06 15:50:28,261 - root - INFO - ************  Login Test is passed  ***************
+2025-10-06 15:50:45,180 - root - INFO - ************  Test_001_Login  ***************
+2025-10-06 15:50:45,181 - root - INFO - ************  Verifying Homepage Title  ***************
+2025-10-06 15:50:46,952 - root - INFO - ************  Homepage title test is passed  ***************
+2025-10-06 15:50:51,523 - root - INFO - ************  VERIFYING LOGIN TEST  ***************
+2025-10-06 15:51:07,475 - root - INFO - ************  Test_001_Login  ***************
+2025-10-06 15:51:07,476 - root - INFO - ************  Verifying Homepage Title  ***************
+2025-10-06 15:51:08,821 - root - ERROR - ************  Homepage title test is failed  ***************
+2025-10-06 15:51:13,796 - root - INFO - ************  VERIFYING LOGIN TEST  ***************
+2025-10-06 15:52:00,476 - root - INFO - ************  Test_001_Login  ***************
+2025-10-06 15:52:00,476 - root - INFO - ************  Verifying Homepage Title  ***************
+2025-10-06 15:52:02,352 - root - INFO - ************  Homepage title test is passed  ***************
+2025-10-06 15:52:07,227 - root - INFO - ************  VERIFYING LOGIN TEST  ***************
+2025-10-06 15:52:11,840 - root - INFO - ************  Login Test is passed  ***************
+2025-10-06 16:26:29,550 - root - INFO - ************  Test_001_Login  ***************
+2025-10-06 16:26:29,550 - root - INFO - ************  Verifying Homepage Title  ***************
+2025-10-06 16:26:32,351 - root - INFO - ************  Homepage title test is passed  ***************
+2025-10-06 16:26:37,199 - root - INFO - ************  VERIFYING LOGIN TEST  ***************
+2025-10-06 16:26:42,407 - root - INFO - ************  Login Test is passed  ***************
+2025-10-06 16:28:12,797 - root - INFO - ************  Test_001_Login  ***************
+2025-10-06 16:28:12,797 - root - INFO - ************  Verifying Homepage Title  ***************
+2025-10-06 16:28:16,434 - root - INFO - ************  Homepage title test is passed  ***************
+2025-10-06 16:28:28,950 - root - INFO - ************  VERIFYING LOGIN TEST  ***************
+2025-10-06 16:57:07,298 - root - INFO - ************  Test_001_Login  ***************
+2025-10-06 16:57:07,299 - root - INFO - ************  Verifying Homepage Title  ***************
+2025-10-06 16:57:07,625 - root - INFO - ************  VERIFYING LOGIN TEST  ***************
+2025-10-06 16:57:09,518 - root - INFO - ************  Homepage title test is passed  ***************
+2025-10-06 16:57:12,440 - root - INFO - ************  Login Test is passed  ***************
+2025-10-06 18:29:38,993 - root - INFO - ************  Test_002_DDT_Login  ***************
+2025-10-06 18:29:38,994 - root - INFO - ************  VERIFYING LOGIN TEST  ***************
+2025-10-06 18:29:46,146 - root - INFO - **** PASS ****
+2025-10-06 18:30:16,402 - root - INFO - ************  Test_002_DDT_Login  ***************
+2025-10-06 18:30:16,403 - root - INFO - ************  VERIFYING LOGIN TEST  ***************
+2025-10-06 18:30:28,343 - root - INFO - ************  Test_002_DDT_Login  ***************
+2025-10-06 18:30:28,343 - root - INFO - ************  VERIFYING LOGIN TEST  ***************
+2025-10-06 18:30:35,598 - root - INFO - **** PASS ****
+2025-10-06 18:31:55,250 - root - INFO - ************  Test_002_DDT_Login  ***************
+2025-10-06 18:31:55,250 - root - INFO - ************  VERIFYING LOGIN TEST  ***************
+2025-10-06 18:32:02,506 - root - INFO - **** PASS ****
+2025-10-06 18:32:04,615 - root - INFO - **** Login DDT test passed ****
+2025-10-06 18:39:30,429 - root - INFO - ************  Test_002_DDT_Login  ***************
+2025-10-06 18:39:30,430 - root - INFO - ************  VERIFYING LOGIN TEST  ***************
+2025-10-06 18:39:39,800 - root - INFO - **** PASS ****
+2025-10-06 18:39:41,285 - root - INFO - **** Login DDT test passed ****
+2025-10-06 18:39:46,499 - root - INFO - **** PASS ****
+2025-10-06 18:42:27,292 - root - INFO - ************  Test_002_DDT_Login  ***************
+2025-10-06 18:42:27,293 - root - INFO - ************  VERIFYING LOGIN TEST  ***************
+2025-10-06 18:42:36,770 - root - INFO - **** PASS ****
+2025-10-06 18:42:43,839 - root - INFO - **** PASS ****
+2025-10-06 18:58:36,090 - root - INFO - ************  Test_002_DDT_Login  ***************
+2025-10-06 18:58:36,091 - root - INFO - ************  VERIFYING LOGIN TEST  ***************
+2025-10-06 18:58:45,956 - root - INFO - **** PASS ****
+2025-10-06 18:58:52,664 - root - INFO - **** PASS ****
+2025-10-06 18:59:59,905 - root - INFO - ************  Test_002_DDT_Login  ***************
+2025-10-06 18:59:59,905 - root - INFO - ************  VERIFYING LOGIN TEST  ***************
+2025-10-06 19:00:08,752 - root - INFO - **** PASS ****
+2025-10-06 19:00:15,708 - root - INFO - **** PASS ****
+2025-10-06 19:00:21,308 - root - INFO - **** PASS ****
+2025-10-06 19:00:26,492 - root - INFO - **** PASS ****
+2025-10-06 19:00:26,493 - root - INFO - **** Login DDT test passed ****
+2025-10-06 19:00:26,493 - root - INFO - **** End of Login DDT test ****
+2025-10-06 19:00:26,493 - root - INFO - **** Completed Test_002_DDT_Login ****
+2025-10-08 16:14:43,918 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 16:14:48,918 - root - INFO - ************* Login succesful **********
+2025-10-08 16:14:48,918 - root - INFO - ******* Starting Add Customer Test **********
+2025-10-08 16:18:46,026 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 16:18:48,363 - root - INFO - ************* Login succesful **********
+2025-10-08 16:18:48,363 - root - INFO - ******* Starting Add Customer Test **********
+2025-10-08 16:42:03,318 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 16:42:05,573 - root - INFO - ************* Login succesful **********
+2025-10-08 16:42:05,574 - root - INFO - ******* Starting Add Customer Test **********
+2025-10-08 16:46:14,658 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 16:46:16,786 - root - INFO - ************* Login succesful **********
+2025-10-08 16:46:16,787 - root - INFO - ******* Starting Add Customer Test **********
+2025-10-08 16:48:06,324 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 16:48:10,598 - root - INFO - ************* Login succesful **********
+2025-10-08 16:48:10,598 - root - INFO - ******* Starting Add Customer Test **********
+2025-10-08 16:48:13,989 - root - INFO - ************* Providing customer info **********
+2025-10-08 16:51:44,779 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 16:52:02,599 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 16:52:14,371 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 16:52:18,706 - root - INFO - ************* Login succesful **********
+2025-10-08 16:52:18,707 - root - INFO - ******* Starting Add Customer Test **********
+2025-10-08 16:52:22,425 - root - INFO - ************* Providing customer info **********
+2025-10-08 16:59:00,235 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 16:59:02,522 - root - INFO - ************* Login succesful **********
+2025-10-08 16:59:02,522 - root - INFO - ******* Starting Add Customer Test **********
+2025-10-08 16:59:06,970 - root - INFO - ************* Providing customer info **********
+2025-10-08 17:02:22,615 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 17:02:35,124 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 17:02:58,218 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 17:03:02,129 - root - INFO - ************* Login succesful **********
+2025-10-08 17:03:02,129 - root - INFO - ******* Starting Add Customer Test **********
+2025-10-08 17:03:05,525 - root - INFO - ************* Providing customer info **********
+2025-10-08 17:03:54,870 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 17:03:58,647 - root - INFO - ************* Login succesful **********
+2025-10-08 17:03:58,647 - root - INFO - ******* Starting Add Customer Test **********
+2025-10-08 17:04:13,008 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 17:04:15,082 - root - INFO - ************* Login succesful **********
+2025-10-08 17:04:15,082 - root - INFO - ******* Starting Add Customer Test **********
+2025-10-08 17:06:08,483 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 17:06:12,740 - root - INFO - ************* Login succesful **********
+2025-10-08 17:06:12,741 - root - INFO - ******* Starting Add Customer Test **********
+2025-10-08 17:06:36,541 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 17:06:48,129 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 17:06:51,801 - root - INFO - ************* Login succesful **********
+2025-10-08 17:06:51,801 - root - INFO - ******* Starting Add Customer Test **********
+2025-10-08 17:06:54,624 - root - INFO - ************* Providing customer info **********
+2025-10-08 17:10:10,457 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 17:10:14,847 - root - INFO - ************* Login succesful **********
+2025-10-08 17:10:14,847 - root - INFO - ******* Starting Add Customer Test **********
+2025-10-08 17:12:10,872 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 17:12:24,616 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 17:12:34,077 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 17:12:44,563 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 17:12:55,433 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 17:13:08,580 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 17:13:10,586 - root - INFO - ************* Login succesful **********
+2025-10-08 17:13:10,586 - root - INFO - ******* Starting Add Customer Test **********
+2025-10-08 17:13:19,195 - root - INFO - ************* Providing customer info **********
+2025-10-08 17:15:29,014 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 17:15:33,106 - root - INFO - ************* Login succesful **********
+2025-10-08 17:15:33,106 - root - INFO - ******* Starting Add Customer Test **********
+2025-10-08 17:17:49,473 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 17:18:01,713 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 17:18:17,077 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 17:18:22,819 - root - INFO - ************* Login succesful **********
+2025-10-08 17:18:22,819 - root - INFO - ******* Starting Add Customer Test **********
+2025-10-08 17:18:28,427 - root - INFO - ************* Providing customer info **********
+2025-10-08 17:21:36,210 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 17:21:38,572 - root - INFO - ************* Login succesful **********
+2025-10-08 17:21:38,572 - root - INFO - ******* Starting Add Customer Test **********
+2025-10-08 17:21:46,235 - root - INFO - ************* Providing customer info **********
+2025-10-08 17:22:53,878 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 17:23:07,030 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 17:23:28,723 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 17:23:33,350 - root - INFO - ************* Login succesful **********
+2025-10-08 17:23:33,351 - root - INFO - ******* Starting Add Customer Test **********
+2025-10-08 17:24:34,814 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 17:24:38,545 - root - INFO - ************* Login succesful **********
+2025-10-08 17:24:38,545 - root - INFO - ******* Starting Add Customer Test **********
+2025-10-08 17:27:22,962 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 17:27:26,917 - root - INFO - ************* Login succesful **********
+2025-10-08 17:27:26,918 - root - INFO - ******* Starting Add Customer Test **********
+2025-10-08 17:31:50,055 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 17:31:54,828 - root - INFO - ************* Login succesful **********
+2025-10-08 17:31:54,828 - root - INFO - ******* Starting Add Customer Test **********
+2025-10-08 17:33:25,907 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 17:33:28,679 - root - INFO - ************* Login succesful **********
+2025-10-08 17:33:28,679 - root - INFO - ******* Starting Add Customer Test **********
+2025-10-08 17:33:34,154 - root - INFO - ************* Providing customer info **********
+2025-10-08 17:34:52,061 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 17:35:03,126 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 17:35:08,135 - root - INFO - ************* Login succesful **********
+2025-10-08 17:35:08,135 - root - INFO - ******* Starting Add Customer Test **********
+2025-10-08 17:35:18,936 - root - INFO - ************* Providing customer info **********
+2025-10-08 17:36:18,487 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 17:36:20,683 - root - INFO - ************* Login succesful **********
+2025-10-08 17:36:20,683 - root - INFO - ******* Starting Add Customer Test **********
+2025-10-08 17:36:26,366 - root - INFO - ************* Providing customer info **********
+2025-10-08 17:37:44,130 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 17:37:48,897 - root - INFO - ************* Login succesful **********
+2025-10-08 17:37:48,897 - root - INFO - ******* Starting Add Customer Test **********
+2025-10-08 17:37:51,804 - root - INFO - ************* Providing customer info **********
+2025-10-08 17:38:40,740 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 17:38:45,483 - root - INFO - ************* Login succesful **********
+2025-10-08 17:38:45,483 - root - INFO - ******* Starting Add Customer Test **********
+2025-10-08 17:38:48,019 - root - INFO - ************* Providing customer info **********
+2025-10-08 18:49:32,896 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 18:49:38,528 - root - INFO - ************* Login succesful **********
+2025-10-08 18:49:38,528 - root - INFO - ******* Starting Add Customer Test **********
+2025-10-08 18:49:40,720 - root - INFO - ************* Providing customer info **********
+2025-10-08 18:50:21,200 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 18:50:26,595 - root - INFO - ************* Login succesful **********
+2025-10-08 18:50:26,595 - root - INFO - ******* Starting Add Customer Test **********
+2025-10-08 18:50:29,587 - root - INFO - ************* Providing customer info **********
+2025-10-08 18:52:28,070 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 18:54:52,192 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 18:54:54,859 - root - INFO - ************* Login succesful **********
+2025-10-08 18:54:54,860 - root - INFO - ******* Starting Add Customer Test **********
+2025-10-08 18:55:05,838 - root - INFO - ************* Providing customer info **********
+2025-10-08 19:02:31,242 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 19:02:36,610 - root - INFO - ************* Login succesful **********
+2025-10-08 19:02:36,610 - root - INFO - ******* Starting Add Customer Test **********
+2025-10-08 19:02:39,235 - root - INFO - ************* Providing customer info **********
+2025-10-08 19:15:44,289 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 19:15:49,712 - root - INFO - ************* Login succesful **********
+2025-10-08 19:15:49,712 - root - INFO - ******* Starting Add Customer Test **********
+2025-10-08 19:15:52,177 - root - INFO - ************* Providing customer info **********
+2025-10-08 19:21:58,561 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 19:22:05,608 - root - INFO - ************* Login succesful **********
+2025-10-08 19:22:05,608 - root - INFO - ******* Starting Add Customer Test **********
+2025-10-08 19:22:10,305 - root - INFO - ************* Providing customer info **********
+2025-10-08 19:23:25,622 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 19:23:32,825 - root - INFO - ************* Login succesful **********
+2025-10-08 19:23:32,826 - root - INFO - ******* Starting Add Customer Test **********
+2025-10-08 19:23:35,899 - root - INFO - ************* Providing customer info **********
+2025-10-08 19:24:59,720 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 19:25:04,700 - root - INFO - ************* Login succesful **********
+2025-10-08 19:25:04,700 - root - INFO - ******* Starting Add Customer Test **********
+2025-10-08 19:25:09,035 - root - INFO - ************* Providing customer info **********
+2025-10-08 19:28:57,982 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 19:29:04,733 - root - INFO - ************* Login succesful **********
+2025-10-08 19:29:04,733 - root - INFO - ******* Starting Add Customer Test **********
+2025-10-08 19:29:07,598 - root - INFO - ************* Providing customer info **********
+2025-10-08 19:32:52,556 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 19:32:59,081 - root - INFO - ************* Login succesful **********
+2025-10-08 19:32:59,081 - root - INFO - ******* Starting Add Customer Test **********
+2025-10-08 19:33:02,738 - root - INFO - ************* Providing customer info **********
+2025-10-08 19:33:34,434 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 19:33:36,845 - root - INFO - ************* Login succesful **********
+2025-10-08 19:33:36,845 - root - INFO - ******* Starting Add Customer Test **********
+2025-10-08 19:33:46,465 - root - INFO - ************* Providing customer info **********
+2025-10-08 19:36:12,926 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 19:36:19,868 - root - INFO - ************* Login succesful **********
+2025-10-08 19:36:19,868 - root - INFO - ******* Starting Add Customer Test **********
+2025-10-08 19:36:23,362 - root - INFO - ************* Providing customer info **********
+2025-10-08 19:39:02,838 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 19:39:10,226 - root - INFO - ************* Login succesful **********
+2025-10-08 19:39:10,227 - root - INFO - ******* Starting Add Customer Test **********
+2025-10-08 19:39:14,570 - root - INFO - ************* Providing customer info **********
+2025-10-08 19:40:20,896 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 19:40:26,947 - root - INFO - ************* Login succesful **********
+2025-10-08 19:40:26,947 - root - INFO - ******* Starting Add Customer Test **********
+2025-10-08 19:40:30,626 - root - INFO - ************* Providing customer info **********
+2025-10-08 19:40:46,843 - root - INFO - ************* Saving customer info **********
+2025-10-08 19:40:46,843 - root - INFO - ********* Add customer validation started *****************
+2025-10-08 19:41:43,951 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 19:41:49,770 - root - INFO - ************* Login succesful **********
+2025-10-08 19:41:49,770 - root - INFO - ******* Starting Add Customer Test **********
+2025-10-08 19:41:53,899 - root - INFO - ************* Providing customer info **********
+2025-10-08 19:42:08,275 - root - INFO - ************* Saving customer info **********
+2025-10-08 19:42:08,275 - root - INFO - ********* Add customer validation started *****************
+2025-10-08 19:48:24,136 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-08 19:48:31,002 - root - INFO - ************* Login succesful **********
+2025-10-08 19:48:31,002 - root - INFO - ******* Starting Add Customer Test **********
+2025-10-08 19:48:34,587 - root - INFO - ************* Providing customer info **********
+2025-10-08 19:48:49,940 - root - INFO - ************* Saving customer info **********
+2025-10-08 19:48:49,940 - root - INFO - ********* Add customer validation started *****************
+2025-10-08 19:48:52,139 - root - INFO - ********* Add customer Test Passed *********
+2025-10-08 19:48:52,361 - root - INFO - ******* Ending Add customer test **********
+2025-10-08 20:22:09,825 - root - INFO - ************* SearchCustomerByEmail_004 **********
+2025-10-08 20:22:15,099 - root - INFO - ************* Login succesful **********
+2025-10-08 20:22:15,099 - root - INFO - ******* Starting Search Customer By Email **********
+2025-10-08 20:22:18,039 - root - INFO - ************* searching customer by emailID **********
+2025-10-08 20:23:22,081 - root - INFO - ************* SearchCustomerByEmail_004 **********
+2025-10-08 20:23:28,486 - root - INFO - ************* Login succesful **********
+2025-10-08 20:23:28,486 - root - INFO - ******* Starting Search Customer By Email **********
+2025-10-08 20:23:31,030 - root - INFO - ************* searching customer by emailID **********
+2025-10-08 20:23:39,155 - root - INFO - ***************  TC_SearchCustomerByEmail_004 Finished  *********** 
+2025-10-14 15:41:37,295 - root - INFO - ************* SearchCustomerByName_005 **********
+2025-10-14 15:41:42,782 - root - INFO - ************* Login succesful **********
+2025-10-14 15:41:42,782 - root - INFO - ******* Starting Search Customer By Name **********
+2025-10-14 15:41:44,449 - root - INFO - ************* searching customer by emailID **********
+2025-10-14 15:41:49,914 - root - INFO - ***************  TC_SearchCustomerByName_005 Finished  *********** 
+2025-10-14 16:05:39,380 - root - INFO - ************  VERIFYING LOGIN TEST  ***************
+2025-10-14 16:05:39,380 - root - INFO - ************  VERIFYING LOGIN TEST  ***************
+2025-10-14 16:05:39,380 - root - INFO - ************  VERIFYING LOGIN TEST  ***************
+2025-10-14 16:05:39,380 - root - INFO - ************  VERIFYING LOGIN TEST  ***************
+2025-10-14 16:05:39,380 - root - INFO - ************  VERIFYING LOGIN TEST  ***************
+2025-10-14 16:05:47,289 - root - ERROR - ************  Login Test is failed  ***************
+2025-10-14 16:05:47,289 - root - ERROR - ************  Login Test is failed  ***************
+2025-10-14 16:05:47,289 - root - ERROR - ************  Login Test is failed  ***************
+2025-10-14 16:05:47,289 - root - ERROR - ************  Login Test is failed  ***************
+2025-10-14 16:05:47,289 - root - ERROR - ************  Login Test is failed  ***************
+2025-10-14 16:08:08,951 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-14 16:08:08,951 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-14 16:08:08,951 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-14 16:08:08,951 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-14 16:08:08,951 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-14 16:08:12,754 - root - INFO - ************* Login succesful **********
+2025-10-14 16:08:12,754 - root - INFO - ************* Login succesful **********
+2025-10-14 16:08:12,754 - root - INFO - ************* Login succesful **********
+2025-10-14 16:08:12,754 - root - INFO - ************* Login succesful **********
+2025-10-14 16:08:12,754 - root - INFO - ************* Login succesful **********
+2025-10-14 16:08:12,755 - root - INFO - ******* Starting Add Customer Test **********
+2025-10-14 16:08:12,755 - root - INFO - ******* Starting Add Customer Test **********
+2025-10-14 16:08:12,755 - root - INFO - ******* Starting Add Customer Test **********
+2025-10-14 16:08:12,755 - root - INFO - ******* Starting Add Customer Test **********
+2025-10-14 16:08:12,755 - root - INFO - ******* Starting Add Customer Test **********
+2025-10-14 16:08:15,903 - root - INFO - ************* Providing customer info **********
+2025-10-14 16:08:15,903 - root - INFO - ************* Providing customer info **********
+2025-10-14 16:08:15,903 - root - INFO - ************* Providing customer info **********
+2025-10-14 16:08:15,903 - root - INFO - ************* Providing customer info **********
+2025-10-14 16:08:15,903 - root - INFO - ************* Providing customer info **********
+2025-10-14 16:08:28,562 - root - INFO - ************* Saving customer info **********
+2025-10-14 16:08:28,562 - root - INFO - ************* Saving customer info **********
+2025-10-14 16:08:28,562 - root - INFO - ************* Saving customer info **********
+2025-10-14 16:08:28,562 - root - INFO - ************* Saving customer info **********
+2025-10-14 16:08:28,562 - root - INFO - ************* Saving customer info **********
+2025-10-14 16:08:28,563 - root - INFO - ********* Add customer validation started *****************
+2025-10-14 16:08:28,563 - root - INFO - ********* Add customer validation started *****************
+2025-10-14 16:08:28,563 - root - INFO - ********* Add customer validation started *****************
+2025-10-14 16:08:28,563 - root - INFO - ********* Add customer validation started *****************
+2025-10-14 16:08:28,563 - root - INFO - ********* Add customer validation started *****************
+2025-10-14 16:08:30,646 - root - INFO - ********* Add customer Test Passed *********
+2025-10-14 16:08:30,646 - root - INFO - ********* Add customer Test Passed *********
+2025-10-14 16:08:30,646 - root - INFO - ********* Add customer Test Passed *********
+2025-10-14 16:08:30,646 - root - INFO - ********* Add customer Test Passed *********
+2025-10-14 16:08:30,646 - root - INFO - ********* Add customer Test Passed *********
+2025-10-14 16:08:30,885 - root - INFO - ******* Ending Add customer test **********
+2025-10-14 16:08:30,885 - root - INFO - ******* Ending Add customer test **********
+2025-10-14 16:08:30,885 - root - INFO - ******* Ending Add customer test **********
+2025-10-14 16:08:30,885 - root - INFO - ******* Ending Add customer test **********
+2025-10-14 16:08:30,885 - root - INFO - ******* Ending Add customer test **********
+2025-10-14 16:08:37,564 - root - INFO - ************  VERIFYING LOGIN TEST  ***************
+2025-10-14 16:08:37,564 - root - INFO - ************  VERIFYING LOGIN TEST  ***************
+2025-10-14 16:08:37,564 - root - INFO - ************  VERIFYING LOGIN TEST  ***************
+2025-10-14 16:08:37,564 - root - INFO - ************  VERIFYING LOGIN TEST  ***************
+2025-10-14 16:08:37,564 - root - INFO - ************  VERIFYING LOGIN TEST  ***************
+2025-10-14 16:08:41,849 - root - ERROR - ************  Login Test is failed  ***************
+2025-10-14 16:08:41,849 - root - ERROR - ************  Login Test is failed  ***************
+2025-10-14 16:08:41,849 - root - ERROR - ************  Login Test is failed  ***************
+2025-10-14 16:08:41,849 - root - ERROR - ************  Login Test is failed  ***************
+2025-10-14 16:08:41,849 - root - ERROR - ************  Login Test is failed  ***************
+2025-10-14 16:12:16,399 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-14 16:12:16,399 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-14 16:12:16,399 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-14 16:12:16,399 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-14 16:12:16,399 - root - INFO - ************* Test_003_AddCustomer **********
+2025-10-14 16:12:20,238 - root - INFO - ************* Login succesful **********
+2025-10-14 16:12:20,238 - root - INFO - ************* Login succesful **********
+2025-10-14 16:12:20,238 - root - INFO - ************* Login succesful **********
+2025-10-14 16:12:20,238 - root - INFO - ************* Login succesful **********
+2025-10-14 16:12:20,238 - root - INFO - ************* Login succesful **********
+2025-10-14 16:12:20,238 - root - INFO - ******* Starting Add Customer Test **********
+2025-10-14 16:12:20,238 - root - INFO - ******* Starting Add Customer Test **********
+2025-10-14 16:12:20,238 - root - INFO - ******* Starting Add Customer Test **********
+2025-10-14 16:12:20,238 - root - INFO - ******* Starting Add Customer Test **********
+2025-10-14 16:12:20,238 - root - INFO - ******* Starting Add Customer Test **********
+2025-10-14 16:12:23,048 - root - INFO - ************* Providing customer info **********
+2025-10-14 16:12:23,048 - root - INFO - ************* Providing customer info **********
+2025-10-14 16:12:23,048 - root - INFO - ************* Providing customer info **********
+2025-10-14 16:12:23,048 - root - INFO - ************* Providing customer info **********
+2025-10-14 16:12:23,048 - root - INFO - ************* Providing customer info **********
+2025-10-14 16:12:35,704 - root - INFO - ************* Saving customer info **********
+2025-10-14 16:12:35,704 - root - INFO - ************* Saving customer info **********
+2025-10-14 16:12:35,704 - root - INFO - ************* Saving customer info **********
+2025-10-14 16:12:35,704 - root - INFO - ************* Saving customer info **********
+2025-10-14 16:12:35,704 - root - INFO - ************* Saving customer info **********
+2025-10-14 16:12:35,705 - root - INFO - ********* Add customer validation started *****************
+2025-10-14 16:12:35,705 - root - INFO - ********* Add customer validation started *****************
+2025-10-14 16:12:35,705 - root - INFO - ********* Add customer validation started *****************
+2025-10-14 16:12:35,705 - root - INFO - ********* Add customer validation started *****************
+2025-10-14 16:12:35,705 - root - INFO - ********* Add customer validation started *****************
+2025-10-14 16:12:37,777 - root - INFO - ********* Add customer Test Passed *********
+2025-10-14 16:12:37,777 - root - INFO - ********* Add customer Test Passed *********
+2025-10-14 16:12:37,777 - root - INFO - ********* Add customer Test Passed *********
+2025-10-14 16:12:37,777 - root - INFO - ********* Add customer Test Passed *********
+2025-10-14 16:12:37,777 - root - INFO - ********* Add customer Test Passed *********
+2025-10-14 16:12:37,955 - root - INFO - ******* Ending Add customer test **********
+2025-10-14 16:12:37,955 - root - INFO - ******* Ending Add customer test **********
+2025-10-14 16:12:37,955 - root - INFO - ******* Ending Add customer test **********
+2025-10-14 16:12:37,955 - root - INFO - ******* Ending Add customer test **********
+2025-10-14 16:12:37,955 - root - INFO - ******* Ending Add customer test **********
+2025-10-14 16:12:44,607 - root - INFO - ************  VERIFYING LOGIN TEST  ***************
+2025-10-14 16:12:44,607 - root - INFO - ************  VERIFYING LOGIN TEST  ***************
+2025-10-14 16:12:44,607 - root - INFO - ************  VERIFYING LOGIN TEST  ***************
+2025-10-14 16:12:44,607 - root - INFO - ************  VERIFYING LOGIN TEST  ***************
+2025-10-14 16:12:44,607 - root - INFO - ************  VERIFYING LOGIN TEST  ***************
+2025-10-14 16:12:51,683 - root - INFO - ************  Login Test is passed  ***************
+2025-10-14 16:12:51,683 - root - INFO - ************  Login Test is passed  ***************
+2025-10-14 16:12:51,683 - root - INFO - ************  Login Test is passed  ***************
+2025-10-14 16:12:51,683 - root - INFO - ************  Login Test is passed  ***************
+2025-10-14 16:12:51,683 - root - INFO - ************  Login Test is passed  ***************
